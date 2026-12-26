@@ -85,7 +85,8 @@ Every file inside the `src/` directory represents a fully isolated and functiona
   <img src="images/point.png" width="32%" alt="Point Light" />
   <img src="images/spotlight.png" width="32%" alt="Spotlight" />
 </p>
-
+   * Also some Light Cookie Texture projection!
+   <br/><img src="images/lightcookie" alt="texture projection with light" width="60%" /><br/>
 ---
 
 ## 🛠️ Environment & Toolkit
