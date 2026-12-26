@@ -76,6 +76,16 @@ Every file inside the `src/` directory represents a fully isolated and functiona
 
       <br><img src="images/LightMaps.gif" alt="texture maps" width="60%" /><br>
 
+*   **`LightCasters.cpp`**
+    *   *Technical Focus:* Learnt About three different light casters ie, directional(when source at infinity), point(for bulbs and all) and spotlight(for flash),
+       understood the math behind, attenuation and smoothing edge cutoff. 
+    *   *Output Output Preview:* *(shows light interaction).*
+   <p align="center">
+  <img src="images/directional.png" width="32%" alt="Directional Light" />
+  <img src="images/point.png" width="32%" alt="Point Light" />
+  <img src="images/spotlight.png" width="32%" alt="Spotlight" />
+</p>
+
 ---
 
 ## 🛠️ Environment & Toolkit
