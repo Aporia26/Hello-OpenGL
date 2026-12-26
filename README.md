@@ -87,6 +87,15 @@ Every file inside the `src/` directory represents a fully isolated and functiona
 </p>
    * Also some Light Cookie Texture projection!
    <br/><img src="images/lightcookie.png" alt="texture projection with light" width="60%" /><br/>
+
+ *   **`ModelLoading.cpp`**
+    *   *Technical Focus:* Understood about obj wavefront, how it stores data into its format. Made Mesh and Model classes where Model class loads the asset via Assimp and the Mesh class takes its data passed from Model class. Loaded the implementation on .GLB file loading Custom-Made Model. 
+    *   *Output Output Preview:* *(shows CUSTOM-Asset).*
+   <p align="center">
+  <img src="images/Rifle.png" width="32%" alt="Directional Light" />
+  <img src="images/Rifle_wireframe.png" width="32%" alt="Point Light" />
+  <img src="images/Rifle_Lit.png" width="32%" alt="Spotlight" />
+</p>
 ---
 
 ## 🛠️ Environment & Toolkit
