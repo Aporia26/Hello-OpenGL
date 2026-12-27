@@ -99,7 +99,7 @@ Every file inside the `src/` directory represents a fully isolated and functiona
 </p>
 
 *   **`Depth & Stencil Buffer.cpp`**
-    *   *Technical Focus:* What Depth buffer stores and how to make them precise and, visualizing depth buffers in a scene.
+    *   *Technical Focus:* What Depth buffer stores and how to make them precise and, visualizing depth buffers in a scene. Also, how to Prevent Z-Fighting.
       <img src="images/Depth1.png" width="32%" alt="Directional Light" />
      <img src="images/Depth2.png" width="32%" alt="Point Light" />
 ---
