@@ -90,8 +90,8 @@ Every file inside the `src/` directory represents a fully isolated and functiona
 
  *   **`ModelLoading.cpp`**
     *   *Technical Focus:* Understood about obj wavefront, how it stores data into its format. Made Mesh and Model classes where Model class loads the asset via Assimp and the Mesh class takes its data passed from Model class. Loaded the implementation on .GLB file loading Custom-Made Model.
-     
     *   *Output Output Preview:* *(shows CUSTOM-Asset).*
+     <br/>
    <p align="center">
   <img src="images/Rifle.png" width="32%" alt="Directional Light" />
   <img src="images/Rifle_wireframe.png" width="32%" alt="Point Light" />
@@ -102,6 +102,7 @@ Every file inside the `src/` directory represents a fully isolated and functiona
     *   *Technical Focus:* What Depth buffer stores and how to make them precise and, visualizing depth buffers in a scene. Also, how to Prevent Z-Fighting.
       And, how we can manipulate Stencil as Masks on pixels, some implementation done are, outlining/highlighting, X-ray like Wallhack, and real time shadows and reflections using shadow volume etc.
    *   *Output Output Preview:* *(shows Cool Effects).*
+     <br/>
       <img src="images/Depth1.png" width="32%" alt="Directional Light" />
      <img src="images/Depth2.png" width="32%" alt="Point Light" />
       <img src="images/outline_stencil1.png" width="32%" alt="Point Light" />
