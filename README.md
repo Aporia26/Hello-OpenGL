@@ -102,6 +102,13 @@ Every file inside the `src/` directory represents a fully isolated and functiona
     *   *Technical Focus:* What Depth buffer stores and how to make them precise and, visualizing depth buffers in a scene. Also, how to Prevent Z-Fighting.
       <img src="images/Depth1.png" width="32%" alt="Directional Light" />
      <img src="images/Depth2.png" width="32%" alt="Point Light" />
+      <img src="images/outline_stencil1.png" width="32%" alt="Point Light" />
+       <img src="images/outline_stencil2.png" width="32%" alt="Point Light" />
+       <img src="images/outline_stencil3.png" width="32%" alt="Point Light" />
+
+*   **`Blending.cpp`**
+
+  
 ---
 
 ## 🛠️ Environment & Toolkit
